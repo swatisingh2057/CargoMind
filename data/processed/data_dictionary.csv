@@ -1,0 +1,17 @@
+variable,data_type,missing_values,unique_values
+date,datetime64[us],0,2896
+baltic_dry_index,float64,0,1739
+alcoa_corp_stocks,float64,469,1886
+bhp_group_stocks,float64,1,1924
+brent_crude,float64,2,2317
+china_a450,float64,3,2888
+cobe_volatility,float64,35,2456
+dax_performance,float64,2,2893
+ftse100,float64,2,2885
+hindalco_stocks,float64,1,2523
+hsi,float64,1,2895
+rio_tinto_stocks,float64,1,2448
+snp500,float64,2,2882
+spgsia,float64,2,2334
+lme_al,float64,1,1286
+lme_al_inventory,float64,1,2792
