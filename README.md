@@ -1,6 +1,6 @@
 # Freight Chartering AI — Phase-1 Prototype
 
-A research prototype for freight forecasting and vessel/port feasibility screening.
+A research project for freight forecasting and vessel/port feasibility screening.
 
 ## Run locally
 
@@ -17,4 +17,4 @@ streamlit run app.py
 - `database/freight_system.db`: project database with provenance, BDI observations, prototype vessel/port references, and saved scenarios.
 
 ## Important research note
-The current BDI data is used for Phase-1 prototype development. Vessel and port constraint values are explicitly labeled prototype reference values and must be validated with authoritative sources before operational/research claims are made.
+The Vessel and port constraint values are explicitly labeled prototype reference values and must be validated with authoritative sources before operational/research claims are made.
